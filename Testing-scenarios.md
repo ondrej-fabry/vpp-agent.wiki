@@ -52,3 +52,14 @@ since no other interface uses it.
 This is probably caused by some access of invalid pointer from deleted VRF table.
 
 ---
+
+```json
+vpp-agent-ctl -put /vnf-agent/vpp1/vpp/config/v1/vrf/2 - << EOF
+{
+  "name": "vrf2",
+  "interfaces": [
+    { "name": "pg0" }
+  ]
+}
+EOF
+```
